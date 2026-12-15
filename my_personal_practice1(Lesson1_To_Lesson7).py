@@ -1,4 +1,4 @@
-## Task 1: Degisken Takasi ve Tip Analizi (Variables & Types)
+## Task 1: register Takasi ve Tip Analizi (Variables & Types)
 
 variable1 = "42"
 variable2 = 18.75
